@@ -3,11 +3,17 @@ import { Image } from 'astro:assets';
 import FrameDemo from './FrameDemo.astro';
 import ScreenStrip from './ScreenStrip.astro';
 
+import domuraIcon from '../assets/icons/domura.png';
 import moraIcon from '../assets/icons/mora.png';
 import tripzeeIcon from '../assets/icons/tripzee.png';
 import tteryIcon from '../assets/icons/ttery.png';
 import saraIcon from '../assets/icons/sara.png';
 
+import dm1 from '../assets/shots/domura-1.jpg';
+import dm2 from '../assets/shots/domura-2.jpg';
+import dm3 from '../assets/shots/domura-3.jpg';
+import dm4 from '../assets/shots/domura-4.jpg';
+import dm5 from '../assets/shots/domura-5.jpg';
 import tz1 from '../assets/shots/tripzee-1.jpg';
 import tz2 from '../assets/shots/tripzee-2.jpg';
 import tz3 from '../assets/shots/tripzee-3.jpg';
@@ -16,6 +22,14 @@ import tz5 from '../assets/shots/tripzee-5.jpg';
 import ttHome from '../assets/shots/ttery-home.jpg';
 import ttMarket from '../assets/shots/ttery-marketplace.jpg';
 import ttWarn from '../assets/shots/ttery-warning.jpg';
+
+const domuraShots = [
+  { src: dm1, alt: 'Domura App Store screenshot: care for your home with Domu, showing money saved from cleanings.' },
+  { src: dm3, alt: 'Domura 3D guide, step by step: cleaning a refrigerator door seal.' },
+  { src: dm2, alt: 'Domura gas stove guide comparing the pan supports before and after cleaning.' },
+  { src: dm4, alt: 'Domura completion screen showing the estimated repair cost avoided.' },
+  { src: dm5, alt: 'Domura cleaning history grouped by month.' },
+];
 
 const tripzeeShots = [
   { src: tz1, alt: 'Tripzee App Store screenshot: plan your trip easily, with peace of mind.' },
@@ -46,6 +60,27 @@ const saraSteps = [
   </div>
 
   <div class="wrap-wide tiles">
+    <!-- Domura -->
+    <article class="tile" id="domura" aria-labelledby="domura-title" data-reveal>
+      <header class="tile-head">
+        <Image class="icon" src={domuraIcon} alt="" width={160} height={160} />
+        <h3 id="domura-title" translate="no">Domura</h3>
+        <p class="tagline">Care for your home, one appliance at a time.</p>
+        <p class="body">
+          Add your fridge, washing machine or stove and Domura reminds you to clean it, based on how often you use
+          it. 3D guides walk you through each step with safety notes. I lead the team and own the App Store releases.
+        </p>
+        <p class="stack">Swift, SwiftUI, RealityKit, WidgetKit, ActivityKit, EventKit, Supabase</p>
+        <p class="status">Team lead. Launched November 2026.</p>
+        <p class="links">
+          <a class="btn btn--small" href="https://apps.apple.com/id/app/domura/id6823553968" target="_blank" rel="noopener">View on the App Store</a>
+        </p>
+      </header>
+      <div class="tile-media tile-media--wide">
+        <ScreenStrip label="Domura screenshots" shots={domuraShots} />
+      </div>
+    </article>
+
     <!-- Mora -->
     <article class="tile" id="mora" aria-labelledby="mora-title" data-reveal>
       <header class="tile-head">

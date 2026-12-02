@@ -7,6 +7,7 @@ export const profile = {
   location: 'Bali, Indonesia',
   email: 'muhammadsandy171@gmail.com',
   resume: '/M-Sandy-Prastyo-Resume.pdf',
+  portfolio: '/M-Sandy-Prastyo-Portfolio.pdf',
   links: {
     linkedin: 'https://www.linkedin.com/in/muhammad-sandy-prastyo',
     github: 'https://github.com/musanpras',
@@ -31,7 +32,7 @@ export const experience: Experience[] = [
     start: 'Feb 2026',
     end: 'Present',
     summary:
-      'Built 5 native iOS 26 apps in Swift and SwiftUI with designers and developers, and shipped Tripzee and Ttery to the App Store.',
+      'Lead the DUE Studios team behind Domura and own its App Store releases. Built 5 native iOS 26 apps in Swift and SwiftUI with designers and developers, and shipped Domura, Tripzee and Ttery to the App Store.',
   },
   {
     company: 'PT Pegadaian',
@@ -57,34 +58,34 @@ export const experience: Experience[] = [
     location: 'Bandung',
     start: 'Jun 2022',
     end: 'Sep 2023',
-    summary: 'Built the reseller and supplier web apps of a B2B marketplace in React and TypeScript.',
+    summary: 'Built the reseller, supplier and admin web apps of a B2B marketplace in React, TypeScript and Vue.',
   },
   {
     company: 'Reacteev ID',
     title: 'Mobile Developer',
-    location: 'Indonesia',
+    location: 'Bandung',
     start: 'Sep 2021',
     end: 'May 2023',
-    summary: 'Built Lillah in React Native, and Telepandu, Vizta Gym and a Daeng Kurir shopping feature in Flutter.',
+    summary: 'Built Lillah in React Native. In Flutter: Telepandu doctor consultations with Agora video calls, a gym app for Vizta Gym and a Daeng Kurir shopping feature.',
   },
   {
     company: 'Kafilah Corp (Enjiner)',
     title: 'System Analyst, Game Developer, then Project Manager',
-    location: 'Indonesia',
+    location: 'Bandung',
     start: 'Jan 2021',
     end: 'Sep 2021',
-    summary: 'Moved from system analysis to Unity game development, then ran delivery as project manager.',
+    summary: 'Analyzed requirements for a game app, rebuilt an existing game in Unity and C#, then ran delivery as project manager.',
   },
 ];
 
 export const specs: { label: string; items: string[] }[] = [
   {
     label: 'iOS',
-    items: ['Swift', 'SwiftUI', 'UIKit', 'SwiftData', 'Swift Charts', 'WidgetKit', 'App Intents', 'EventKit', 'HealthKit', 'WeatherKit', 'CoreBluetooth'],
+    items: ['Swift', 'SwiftUI', 'UIKit', 'SwiftData', 'Swift Charts', 'WidgetKit', 'ActivityKit', 'RealityKit', 'App Intents', 'EventKit', 'HealthKit', 'WeatherKit', 'CoreBluetooth'],
   },
   {
     label: 'Swift',
-    items: ['Concurrency (async/await)', 'Protocols', 'Generics', 'Swift Package Manager'],
+    items: ['Concurrency (async/await)', 'Protocols', 'Generics', 'Combine', 'Swift Package Manager'],
   },
   {
     label: 'On-device AI',
@@ -92,11 +93,11 @@ export const specs: { label: string; items: string[] }[] = [
   },
   {
     label: 'Architecture',
-    items: ['MVVM', 'Service layer', 'Modular Swift Packages', 'Unit testing', 'REST APIs'],
+    items: ['MVVM', 'Service layer', 'Modular Swift Packages', 'Unit testing (XCTest)', 'REST APIs', 'Supabase'],
   },
   {
     label: 'Tools',
-    items: ['Xcode', 'Git', 'TestFlight', 'App Store Connect', 'Agile/Scrum', 'Challenge Based Learning'],
+    items: ['Xcode', 'Xcode Cloud', 'Git', 'TestFlight', 'App Store Connect', 'Localization', 'Agile/Scrum', 'Challenge Based Learning'],
   },
   {
     label: 'Also',
@@ -107,7 +108,7 @@ export const specs: { label: string; items: string[] }[] = [
 export const background: { label: string; lines: { main: string; note: string }[] }[] = [
   {
     label: 'Education',
-    lines: [{ main: 'BTech in Informatics, Universitas Riau', note: '2015 to 2021' }],
+    lines: [{ main: 'BTech in Informatics, Universitas Riau', note: '2015 to 2021, GPA 3.71' }],
   },
   {
     label: 'Awards',
@@ -120,6 +121,7 @@ export const background: { label: string; lines: { main: string; note: string }[
     label: 'Languages',
     lines: [
       { main: 'Bahasa Indonesia', note: 'Native' },
+      { main: 'Bahasa Melayu', note: 'Fluent' },
       { main: 'English', note: 'Professional working proficiency' },
     ],
   },
