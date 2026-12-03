@@ -2,7 +2,7 @@
 // résumé stay in sync: edit here, not in the components.
 
 export const profile = {
-  name: 'M. Sandy Prastyo',
+  name: 'Sandy Prastyo',
   role: 'iOS Engineer',
   location: 'Bali, Indonesia',
   email: 'muhammadsandy171@gmail.com',

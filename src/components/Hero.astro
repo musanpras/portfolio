@@ -10,7 +10,6 @@ const highlights = [
 
 <section class="hero" id="top" aria-labelledby="hero-title">
   <div class="wrap">
-    <p class="eyebrow rise" style="--i: 0">iOS Engineer in Bali</p>
     <h1 id="hero-title" class="rise" style="--i: 1">{profile.name}</h1>
     <p class="tagline rise" style="--i: 2">Native iOS apps that keep working when the signal drops.</p>
     <div class="actions rise" style="--i: 3">
@@ -41,19 +40,7 @@ const highlights = [
     text-align: center;
   }
 
-  .eyebrow {
-    font-size: clamp(1.05rem, 1rem + 0.3vw, 1.3rem);
-    font-weight: 600;
-    color: #bf4800;
-    letter-spacing: 0.004em;
-  }
-
-  :global(:root.is-dark) .eyebrow {
-    color: #ff9f0a;
-  }
-
   h1 {
-    margin-top: 0.4rem;
     font-size: clamp(3rem, 1.8rem + 5.4vw, 5rem);
     line-height: 1.05;
     letter-spacing: -0.015em;
